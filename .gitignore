@@ -1,0 +1,14 @@
+## gitignore for a chrome extension project
+
+
+# dependencies
+node_modules/
+bower_components/
+jspm_packages/
+.vscode/
+# testing
+/coverage/
+/nyc_output/
+/karma-coverage/
+
+    

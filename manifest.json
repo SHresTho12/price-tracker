@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Shwapno Price Tracker",
+  "version": "1.0",
+  "description": "Track product prices from Shwapno and other e-commerce sites",
+  "permissions": ["storage", "activeTab"],
+  "host_permissions": ["https://www.shwapno.com/*"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Price Tracker"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.shwapno.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
